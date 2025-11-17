@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Yassine</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- boxicon css link -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <link rel="icon" href="img/icon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="overlay"></div>
+    <header>
+        <a href="#" class="logo"><span>Y</span>assine <span> ES-SAIDI</span></a>
+        <ul class="navlist">
+            <li><a href="#home" class="active" data-fr="Accueil" data-en="Home">Accueil</a></li>
+            <li><a href="#about" data-fr="À propos" data-en="About">À propos</a></li>
+            <li><a href="#projets-realises" data-fr="Projets Réalisés" data-en="Projects">Projets Réalisés</a></li>
+            <li><a href="#services" data-fr="Parcours" data-en="Journey">Parcours</a></li>
+            <li><a href="#projet" data-fr="Mes services" data-en="Services">Mes services</a></li>
+            <li><a href="#profile" data-fr="Profil" data-en="Profile">Profil</a></li>
+            <li><a href="#compétences" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+        </ul>
+        <div class="right-header">
+            <div class="language-switcher">
+                <button id="langBtn" class="lang-btn">
+                    <img id="flagIcon" src="https://flagcdn.com/w40/fr.png" alt="Français" class="flag-icon">
+                </button>
+            </div>
+            <!-- Removed Let's chat button -->
+            <div class="menu-icon">
+                <div class="bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <section class="home" id="home">
+        <div class="hero-info">
+            <h3 data-fr="Bienvenue dans mon monde" data-en="Welcome to my world">Bienvenue dans mon monde</h3>
+            <h1 data-fr="Salut je suis yassine" data-en="Hi I'm Yassine">Salut je suis yassine</h1>
+
+            <div class="text-animate">
+                <h2 data-fr="Développeur fullstack" data-en="Fullstack Developer">Développeur fullstack</h2>
+            </div>
+
+            <p data-fr="Passionné par l'innovation technologique, je suis un développeur Full Stack expert, capable de concevoir et de build des applications web complètes, performantes et centrées sur l'expérience utilisateur." data-en="Passionate about technological innovation, I am an expert Full Stack developer, capable of designing and building complete, high-performance web applications centered on user experience.">Passionné par l'innovation technologique, je suis un développeur Full Stack expert, capable de concevoir et de build des applications web complètes, performantes et centrées sur l'expérience utilisateur.</p>
+            
+            <p data-fr="Grâce à ma maîtrise approfondie du front-end et du back-end, j'apporte des solutions robustes, scalables et orientées résultats." data-en="Thanks to my deep mastery of front-end and back-end, I provide robust, scalable and results-oriented solutions.">Grâce à ma maîtrise approfondie du front-end et du back-end, j'apporte des solutions robustes, scalables et orientées résultats.</p>
+            
+            <p data-fr="Aujourd'hui, j'enrichis mon expertise étape par étape dans les domaines DevOps, Cloud Computing, Réseaux informatiques et Project Management, afin de devenir un ingénieur complet capable de gérer l'ensemble du cycle de vie d'un produit : conception, développement, déploiement, optimisation et maintenance." data-en="Today, I am enriching my expertise step by step in DevOps, Cloud Computing, Computer Networks and Project Management, in order to become a complete engineer capable of managing the entire product lifecycle: design, development, deployment, optimization and maintenance.">Aujourd'hui, j'enrichis mon expertise étape par étape dans les domaines DevOps, Cloud Computing, Réseaux informatiques et Project Management, afin de devenir un ingénieur complet capable de gérer l'ensemble du cycle de vie d'un produit : conception, développement, déploiement, optimisation et maintenance.</p>
+            
+            <p data-fr="J'ai réalisé plusieurs projets efficaces et modernes, tout en me maintenant constamment à jour avec les dernières technologies, bonnes pratiques et architectures logicielles." data-en="I have completed several efficient and modern projects, while constantly staying up to date with the latest technologies, best practices and software architectures.">J'ai réalisé plusieurs projets efficaces et modernes, tout en me maintenant constamment à jour avec les dernières technologies, bonnes pratiques et architectures logicielles.</p>
+
+            <div class="btn-box">
+                <a href="mailto:saidiyassine791@gmail.com" class="btn" data-fr="Envoyer e-mail" data-en="Send email">Envoyer e-mail<i class='bx bx-right-arrow-alt' ></i></a>
+                
+            </div>
+
+            <div class="social-media">
+                <div class="bg-icon">
+                    <a href="https://github.com/saidiyassine" target="_blank"><i class='bx bxl-github'></i></a>
+                    <span></span>
+                </div>
+
+                <div class="bg-icon">
+                    <a href="https://www.linkedin.com/in/es-saidi-yassine/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <span></span>
+                </div>
+
+                <div class="bg-icon">
+                    <a href="https://wa.me/+212662163306" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <div class="img-hero">
+            <img src="img/cv.png" alt="" style="border-radius:7px;">
+           <div >
+                <div class="text">
+                    <p></p>
+                </div>
+                <span><i></i></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2 class="heading" data-fr="À propos de moi" data-en="About me">À propos de moi</h2>
+            <h3 data-fr="5 ans d'expérience en développement digital." data-en="5 years of experience in digital development.">5 ans d'expérience en développement digital.</h3>
+            <div class="about-btn">
+                <button class="active" data-fr="Compétences principales" data-en="Main Skills">Compétences principales</button>
+               
+            </div>
+            <div class="content-btn">
+                <div class="content">
+                    <div class="about-row about-row-1">
+                        <div class="text-box">
+                            <p data-fr="Gestion de projet" data-en="Project Management">Gestion de projet</p>
+                            <span data-fr="Je maîtrise la gestion professionnelle des projets logiciels en appliquant les meilleures méthodologies modernes, notamment Scrum, DevOps, CI/CD, automatisation du cycle Dev–Test–Prod, ainsi que les principes de pilotage et d'organisation de haut niveau pour garantir qualité, performance et livraison continue." data-en="I master professional software project management by applying the best modern methodologies, including Scrum, DevOps, CI/CD, automation of the Dev-Test-Prod cycle, as well as high-level management and organization principles to ensure quality, performance and continuous delivery.">Je maîtrise la gestion professionnelle des projets logiciels en appliquant les meilleures méthodologies modernes, notamment Scrum, DevOps, CI/CD, automatisation du cycle Dev–Test–Prod, ainsi que les principes de pilotage et d'organisation de haut niveau pour garantir qualité, performance et livraison continue.</span>
+                        </div>
+                        <p data-fr="Avec cinq ans d'expérience dans le développement digital, je conçois et développe non seulement des sites web, mais aussi des systèmes complets de gestion commerciale, robustes, sécurisés et parfaitement adaptés aux besoins métiers." data-en="With five years of experience in digital development, I design and develop not only websites, but also complete business management systems, robust, secure and perfectly adapted to business needs.">Avec cinq ans d'expérience dans le développement digital, je conçois et développe non seulement des sites web, mais aussi des systèmes complets de gestion commerciale, robustes, sécurisés et parfaitement adaptés aux besoins métiers.</p>
+                    </div>
+                    <div class="about-row about-row-2">
+                        <p data-fr="Mon expertise couvre aussi bien le frontend, où je crée des interfaces modernes et intuitives, que le backend, où je mets en place des architectures fiables, scalables et performantes." data-en="My expertise covers both the frontend, where I create modern and intuitive interfaces, and the backend, where I implement reliable, scalable and high-performance architectures.">Mon expertise couvre aussi bien le frontend, où je crée des interfaces modernes et intuitives, que le backend, où je mets en place des architectures fiables, scalables et performantes.</p>
+                        <div class="text-box">
+                            <p data-fr="Création de plateformes web complètes : applications, services et systèmes sur mesure" data-en="Creation of complete web platforms: custom applications, services and systems">Création de plateformes web complètes : applications, services et systèmes sur mesure</p>
+                            <span data-fr="Conception et développement de systèmes et applications web complets, performants et évolutifs, adaptés aux besoins métiers et intégrant interfaces modernes, logique métier avancée et architectures robustes." data-en="Design and development of complete, high-performance and scalable web systems and applications, adapted to business needs and integrating modern interfaces, advanced business logic and robust architectures.">Conception et développement de systèmes et applications web complets, performants et évolutifs, adaptés aux besoins métiers et intégrant interfaces modernes, logique métier avancée et architectures robustes.</span>
+                        </div>
+                    </div>
+                    <div class="about-row about-row-3">
+                        <div class="text-box">
+                            <p data-fr="Interfaces interactives et systèmes fonctionnels" data-en="Interactive interfaces and functional systems">Interfaces interactives et systèmes fonctionnels</p>
+                            <span data-fr="Réalisation de solutions digitales professionnelles utilisées par des entreprises, écoles, usines et institutions, allant bien au-delà des simples sites statiques ou dynamiques, avec des fonctionnalités avancées : gestion, automatisation, tableaux de bord, workflows, authentification sécurisée et intégrations externes." data-en="Implementation of professional digital solutions used by companies, schools, factories and institutions, going well beyond simple static or dynamic websites, with advanced features: management, automation, dashboards, workflows, secure authentication and external integrations.">Réalisation de solutions digitales professionnelles utilisées par des entreprises, écoles, usines et institutions, allant bien au-delà des simples sites statiques ou dynamiques, avec des fonctionnalités avancées : gestion, automatisation, tableaux de bord, workflows, authentification sécurisée et intégrations externes.</span>
+                        </div>
+                        <p data-fr="Grâce à cette polyvalence, j'ai pu réaliser plusieurs plateformes complexes intégrant gestion, automatisation, statistiques, sécurité et optimisation du flux de travail, tout en garantissant une expérience utilisateur fluide et professionnelle." data-en="Thanks to this versatility, I have been able to create several complex platforms integrating management, automation, statistics, security and workflow optimization, while ensuring a smooth and professional user experience.">Grâce à cette polyvalence, j'ai pu réaliser plusieurs plateformes complexes intégrant gestion, automatisation, statistiques, sécurité et optimisation du flux de travail, tout en garantissant une expérience utilisateur fluide et professionnelle.</p>
+                    </div>
+                    <div class="about-row about-row-4">
+                        <p data-fr="Je conçois et développe des systèmes intelligents qui combinent programmation embarquée, communication en temps réel et intégration avec des plateformes web. Je transforme des idées en solutions techniques fiables, optimisées et capables de fonctionner en autonomie dans des environnements variés." data-en="I design and develop smart systems that combine embedded programming, real-time communication and integration with web platforms. I turn ideas into reliable, optimized technical solutions capable of operating autonomously in a variety of environments.">Je conçois et développe des systèmes intelligents qui combinent programmation embarquée, communication en temps réel et intégration avec des plateformes web. Je transforme des idées en solutions techniques fiables, optimisées et capables de fonctionner en autonomie dans des environnements variés.</p>
+                        <div class="text-box">
+                            <p data-fr="Développement matériel" data-en="Hardware Development">Développement matériel</p>
+                            <span data-fr="Je maîtrise parfaitement Arduino, ESP32 et un large éventail de capteurs et modules électroniques. J'ai conçu des projets combinant hardware, software et réseau, intégrant code embarqué, communication temps réel et plateformes web — un de mes projets a remporté la première place au niveau de la région Fès-Meknès, confirmant la qualité et la solidité de mon travail." data-en="I perfectly master Arduino, ESP32 and a wide range of sensors and electronic modules. I have designed projects combining hardware, software and network, integrating embedded code, real-time communication and web platforms — one of my projects won first place at the Fès-Meknès region level, confirming the quality and solidity of my work.">Je maîtrise parfaitement Arduino, ESP32 et un large éventail de capteurs et modules électroniques. J'ai conçu des projets combinant hardware, software et réseau, intégrant code embarqué, communication temps réel et plateformes web — un de mes projets a remporté la première place au niveau de la région Fès-Meknès, confirmant la qualité et la solidité de mon travail.</span>
+                        </div>
+                    </div>
+                    <div class="about-row about-row-5">
+                        <div class="text-box">
+                            <p data-fr="Certificats" data-en="Certificates">Certificats</p>
+                            <span data-fr="Je possède plusieurs certifications professionnelles, notamment : Certifications Cisco, Attestations d'honneur et Prime, confirmant mes compétences techniques et ma participation à des projets et formations reconnues." data-en="I hold several professional certifications, including: Cisco Certifications, Honors and Prime Certificates, confirming my technical skills and participation in recognized projects and training programs.">Je possède plusieurs certifications professionnelles, notamment : Certifications Cisco, Attestations d'honneur et Prime, confirmant mes compétences techniques et ma participation à des projets et formations reconnues.</span>
+                        </div>
+                        <p data-fr="Mes certifications sont une reconnaissance officielle de mes compétences techniques et de mon engagement professionnel. Elles témoignent de ma capacité à apprendre en continu, à respecter les standards de qualité et à contribuer à des projets exigeants dans des environnements structurés." data-en="My certifications are official recognition of my technical skills and professional commitment. They demonstrate my ability to continuously learn, follow quality standards and contribute to demanding projects in structured environments.">Mes certifications sont une reconnaissance officielle de mes compétences techniques et de mon engagement professionnel. Elles témoignent de ma capacité à apprendre en continu, à respecter les standards de qualité et à contribuer à des projets exigeants dans des environnements structurés.</p>
+                    </div>
+                </div>
+
+
+
+                <!-- <div class="content">
+                    <div class="text-box">
+                    <p>Cours en ligne</p>
+                    <span>Avec l'université du Colorado.</span>
+                </div>
+                <div class="text-box">
+                    <p>Stagiaire chez OFPPT</p>
+                    <span>En développement digital.</span>
+                </div>
+                <div class="text-box">
+                    <p>Baccalouréat scientifique</p>
+                    <span>J'aime les matières scientifiques</span>
+                </div>
+                </div> -->
+            </div>
+            <div class="cvContent">
+                
+            </div>
+        </div>
+        <div class="about-img">
+            <img src="media/barnier.jpeg" alt="" class="aboutHero" style="border-radius:7px;">
+            <div class="showcase-ring">
+                <img src="shapes/ring.png" class="ring">
+                <img src="shapes/circle.png" class="circle">
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets Réalisés Section -->
+    <section class="services" id="projets-realises">
+        <div class="main-text">
+            <h2 class="heading" data-fr="Mes services" data-en="My Services">Mes services</h2>
+        </div>
+
+        <div class="allServices">
+            <div class="servicesItem">
+                <div class="icon-services">
+                    <i class='bx bx-code-alt' ></i>
+                    <span></span>
+                </div>
+                <h3 data-fr="Projet de gestion des sinistres" data-en="Claims Management Project">Projet de gestion des sinistres</h3>
+                <p data-fr="Pour Sanlam Assurance." data-en="For Sanlam Insurance.">Pour Sanlam Assurance.</p>
+                <a href="#" class="readMore" data-fr="Lire plus" data-en="Read More">Lire plus</a>
+            </div>
+
+            <div class="servicesItem">
+                <div class="icon-services">
+                    <i class='bx bx-code-alt' ></i>
+                    <span></span>
+                </div>
+                <h3 data-fr="Projet de gestion des ressources humaines" data-en="Human Resources Management Project">Projet de gestion des ressources humaines </h3>
+                <p data-fr="Pour la société d'exportation Belmar." data-en="For Belmar export company.">Pour la société d'exportation Belmar.</p>
+                <a href="#" class="readMore" data-fr="Lire plus" data-en="Read More">Lire plus</a>
+            </div>
+
+            <div class="servicesItem">
+                <div class="icon-services">
+                    <i class='bx bx-desktop' ></i>
+                    <span></span>
+                </div>
+                <h3 data-fr="Projet de gestion des présences des employés" data-en="Employee Attendance Management Project">Projet de gestion des présences des employés</h3>
+                <p data-fr="Projet MERN stack avec Arduino Uno et ESP32 et multiple capteurs." data-en="MERN stack project with Arduino Uno and ESP32 and multiple sensors.">Projet MERN stack avec Arduino Uno et ESP32 et multiple capteurs.</p>
+                <a href="#" class="readMore" data-fr="Lire plus" data-en="Read More">Lire plus</a>
+            </div>
+
+            <div class="servicesItem">
+                <div class="icon-services">
+                    <i class='bx bx-map' ></i>
+                    <span></span>
+                </div>
+                <h3 data-fr="Projet de gestion des trajets et circulation des transports personnels" data-en="Personal Transport Routes and Traffic Management Project">Projet de gestion des trajets et circulation des transports personnels</h3>
+                <p data-fr="Utilisant Google Maps et gestion de trafic pour optimiser les déplacements." data-en="Using Google Maps and traffic management to optimize travel.">Utilisant Google Maps et gestion de trafic pour optimiser les déplacements.</p>
+                <a href="#" class="readMore" data-fr="Lire plus" data-en="Read More">Lire plus</a>
+            </div>
+
+            <div class="servicesItem">
+                <div class="icon-services">
+                    <i class='bx bx-certification' ></i>
+                    <span></span>
+                </div>
+                <h3 data-fr="Projet de gestion des certifications des employés et statistiques" data-en="Employee Certification and Statistics Management Project">Projet de gestion des certifications des employés et statistiques</h3>
+                <p data-fr="Système complet de suivi des certifications avec tableaux de bord statistiques." data-en="Complete certification tracking system with statistical dashboards.">Système complet de suivi des certifications avec tableaux de bord statistiques.</p>
+                <a href="#" class="readMore" data-fr="Lire plus" data-en="Read More">Lire plus</a>
+            </div>
+
+            <div class="servicesItem">
+                <div class="icon-services">
+                    <i class='bx bx-building-house' ></i>
+                    <span></span>
+                </div>
+                <h3 data-fr="Projet de gestion d'école avec 6 rôles" data-en="School Management Project with 6 Roles">Projet de gestion d'école avec 6 rôles</h3>
+                <p data-fr="Du directeur jusqu'aux parents, système complet de gestion scolaire multi-rôles." data-en="From director to parents, complete multi-role school management system.">Du directeur jusqu'aux parents, système complet de gestion scolaire multi-rôles.</p>
+                <a href="#" class="readMore" data-fr="Lire plus" data-en="Read More">Lire plus</a>
+            </div>
+
+            <div class="servicesItem">
+                <div class="icon-services">
+                    <i class='bx bx-face' ></i>
+                    <span></span>
+                </div>
+                <h3 data-fr="Projet de gestion de présence par détection faciale" data-en="Attendance Management Project by Facial Recognition">Projet de gestion de présence par détection faciale</h3>
+                <p data-fr="Système automatisé de pointage utilisant la reconnaissance faciale avancée." data-en="Automated attendance system using advanced facial recognition.">Système automatisé de pointage utilisant la reconnaissance faciale avancée.</p>
+                <a href="#" class="readMore" data-fr="Lire plus" data-en="Read More">Lire plus</a>
+            </div>
+        </div>
+
+        <div class="showcase">
+            <img src="shapes/ring.png" class="ring">
+            <img src="shapes/circle.png" class="circle">
+            <img src="shapes/circle.png" class="circle2">
+            <img src="shapes/circle.png" class="circle3">
+            <img src="shapes/half-ring.png" class="half-ring">
+        </div>
+    </section>
+
+    <!-- Mon Parcours Section -->
+    <section class="mon-parcours-section" id="services">
+        <div class="parcours-container">
+            <div class="parcours-header">
+                <h2 class="heading" data-fr="Mon Parcours" data-en="My Journey">Mon Parcours</h2>
+                <p class="subtitle" data-fr="ACADÉMIQUE ET PROFESSIONNEL" data-en="ACADEMIC AND PROFESSIONAL">ACADÉMIQUE ET PROFESSIONNEL</p>
+            </div>
+
+            <div class="parcours-content">
+                <!-- Sidebar avec filtres -->
+                <div class="parcours-sidebar">
+                    <div class="filter-section">
+                        <h3 data-fr="Filter par" data-en="Filter by">Filter par</h3>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all" data-fr="Tout afficher" data-en="Show All">Tout afficher</button>
+                            <button class="filter-btn" data-filter="academique" data-fr="Académique" data-en="Academic">Académique</button>
+                            <button class="filter-btn" data-filter="professionnel" data-fr="Professionnel" data-en="Professional">Professionnel</button>
+                        </div>
+                    </div>
+
+                    <div class="stats-section">
+                        <div class="stat-item">
+                            <span class="stat-number" id="total-count">21</span>
+                            <span class="stat-label" data-fr="Total" data-en="Total">Total</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="academique-count">10</span>
+                            <span class="stat-label" data-fr="Académique" data-en="Academic">Académique</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="professionnel-count">11</span>
+                            <span class="stat-label" data-fr="Professionnel" data-en="Professional">Professionnel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grille des éléments -->
+                <div class="parcours-grid">
+                    <!-- Éléments Académiques - Ordre Chronologique -->
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/bac.jpeg" alt="Baccalauréat">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Baccalauréat" data-en="High School Diploma">Baccalauréat</h4>
+                            <p data-fr="Baccalauréat scientifique avec mention" data-en="Scientific baccalaureate with honors">Baccalauréat scientifique avec mention</p>
+                            <span class="item-year">2019</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/relever de note bac.jpeg" alt="Relevé Baccalauréat">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Relevé Baccalauréat" data-en="High School Transcript">Relevé Baccalauréat</h4>
+                            <p data-fr="Relevé de notes du baccalauréat scientifique" data-en="Scientific baccalaureate transcript">Relevé de notes du baccalauréat scientifique</p>
+                            <span class="item-year">2019</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/diplome d'ista.jpeg" alt="Diplôme ISTA">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Diplôme Technicien Spécialisé" data-en="Specialized Technician Diploma">Diplôme Technicien Spécialisé</h4>
+                            <p data-fr="Diplôme de technicien spécialisé en développement digital - ISTA" data-en="Specialized technician diploma in digital development - ISTA">Diplôme de technicien spécialisé en développement digital - ISTA</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/relever de note 1 ere année ista.jpeg" alt="Relevé 1ère Année ISTA">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="1ère Année ISTA" data-en="1st Year ISTA">1ère Année ISTA</h4>
+                            <p data-fr="Relevé de notes de la première année à l'ISTA" data-en="First year transcript at ISTA">Relevé de notes de la première année à l'ISTA</p>
+                            <span class="item-year">2023</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/relever de note  2 eme année ista.jpeg" alt="Relevé 2ème Année ISTA">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="2ème Année ISTA" data-en="2nd Year ISTA">2ème Année ISTA</h4>
+                            <p data-fr="Relevé de notes de la deuxième année à l'ISTA" data-en="Second year transcript at ISTA">Relevé de notes de la deuxième année à l'ISTA</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/attestation de réussite licence.jpeg" alt="Licence">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Licence en Ingénierie Informatique" data-en="Bachelor's in Computer Engineering">Licence en Ingénierie Informatique</h4>
+                            <p data-fr="Licence en ingénierie informatique et développement logiciel" data-en="Bachelor's degree in computer engineering and software development">Licence en ingénierie informatique et développement logiciel</p>
+                            <span class="item-year">2025</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/relever de note licence.jpeg" alt="Relevé de Notes Licence">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Relevé Licence Ingénierie" data-en="Engineering Bachelor's Transcript">Relevé Licence Ingénierie</h4>
+                            <p data-fr="Relevé de notes de la licence en ingénierie informatique" data-en="Computer engineering bachelor's degree transcript">Relevé de notes de la licence en ingénierie informatique</p>
+                            <span class="item-year">2025</span>
+                        </div>
+                    </div>
+
+                    <!-- Certifications et Prix d'Excellence -->
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/attestation js 1.jpeg" alt="Certification JavaScript">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Certification JavaScript" data-en="JavaScript Certification">Certification JavaScript</h4>
+                            <p data-fr="Formation complète en développement JavaScript" data-en="Complete JavaScript development training">Formation complète en développement JavaScript</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/attestation js 2.jpeg" alt="Certification JavaScript Avancée">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="JavaScript Avancé" data-en="Advanced JavaScript">JavaScript Avancé</h4>
+                            <p data-fr="Certification en JavaScript avancé et frameworks modernes" data-en="Advanced JavaScript and modern frameworks certification">Certification en JavaScript avancé et frameworks modernes</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/attestation d'exellence ista.jpeg" alt="Excellence ISTA">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Prix d'Excellence ISTA" data-en="ISTA Excellence Award">Prix d'Excellence ISTA</h4>
+                            <p data-fr="Attestation d'excellence académique à l'ISTA" data-en="Academic excellence certificate at ISTA">Attestation d'excellence académique à l'ISTA</p>
+                            <span class="item-year">2025</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/image de prix d'excellence.jpeg" alt="Prix d'Excellence">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Prix d'Excellence Général" data-en="General Excellence Prize">Prix d'Excellence Général</h4>
+                            <p data-fr="Reconnaissance pour les résultats académiques exceptionnels" data-en="Recognition for exceptional academic results">Reconnaissance pour les résultats académiques exceptionnels</p>
+                            <span class="item-year">2025</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item academique" data-category="academique">
+                        <div class="item-image">
+                            <img src="media/academique/image exe.jpeg" alt="Excellence Académique">
+                            <div class="item-overlay">
+                                <span class="category-badge academique" data-fr="ACADÉMIQUE" data-en="ACADEMIC">ACADÉMIQUE</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Excellence Académique" data-en="Academic Excellence">Excellence Académique</h4>
+                            <p data-fr="Distinction pour performance académique remarquable" data-en="Distinction for remarkable academic performance">Distinction pour performance académique remarquable</p>
+                            <span class="item-year">2025</span>
+                        </div>
+                    </div>
+
+                    <!-- Éléments Professionnels -->
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/attestation de premier place au projet.jpeg" alt="Premier Prix">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Prix Région Fès-Meknès" data-en="Fès-Meknès Region Prize">Prix Région Fès-Meknès</h4>
+                            <p data-fr="Première place pour innovation technologique" data-en="First place for technological innovation">Première place pour innovation technologique</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/attestation de stage .jpeg" alt="Stage Professionnel">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Stage Ressources Humaines" data-en="HR Internship">Stage Ressources Humaines</h4>
+                            <p data-fr="Stage chez Belle Maroquinerie - Gestion administrative du personnel, paie, déclarations CNSS et attestations" data-en="Internship at Belle Maroquinerie - HR administration, payroll, CNSS declarations and employee certificates">Stage chez Belle Maroquinerie - Gestion administrative du personnel, paie, déclarations CNSS et attestations</p>
+                            <span class="item-year">2023-2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/attestation de realisation du projet.jpeg" alt="Projet Sanlam">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Application Web MAAKA Consulting" data-en="MAAKA Consulting Web Application">Application Web MAAKA Consulting</h4>
+                            <p data-fr="Développement d'une application web complète pour MAAKA Consulting avec 7 modules : RH, gestion des apprenants, finance, planification, gestion de projet et archivage numérique" data-en="Development of a complete web application for MAAKA Consulting with 7 modules: HR, learner management, finance, planning, project management and digital archiving">Développement d'une application web complète pour MAAKA Consulting avec 7 modules : RH, gestion des apprenants, finance, planification, gestion de projet et archivage numérique</p>
+                            <span class="item-year">2025</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/moi dans le journal.jpeg" alt="Médias">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Couverture Médiatique" data-en="Media Coverage">Couverture Médiatique</h4>
+                            <p data-fr="Apparition dans la presse pour mes réalisations" data-en="Press coverage for my achievements">Apparition dans la presse pour mes réalisations</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/parole chez indh.jpeg" alt="Conférence INDH">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Conférence INDH" data-en="INDH Conference">Conférence INDH</h4>
+                            <p data-fr="Présentation de projets innovants" data-en="Presentation of innovative projects">Présentation de projets innovants</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/photo de evenement.jpeg" alt="Événement Tech">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Événements Tech" data-en="Tech Events">Événements Tech</h4>
+                            <p data-fr="Participation à des événements technologiques" data-en="Participation in technological events">Participation à des événements technologiques</p>
+                            <span class="item-year">2025</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/attestation de participation.jpeg" alt="Participation Événements">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Participation Active" data-en="Active Participation">Participation Active</h4>
+                            <p data-fr="Attestation de participation à des événements professionnels" data-en="Certificate of participation in professional events">Attestation de participation à des événements professionnels</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/image de prix.jpeg" alt="Prix et Récompenses">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Prix et Récompenses" data-en="Awards and Prizes">Prix et Récompenses</h4>
+                            <p data-fr="Reconnaissance pour l'excellence en développement" data-en="Recognition for excellence in development">Reconnaissance pour l'excellence en développement</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <!-- Vidéos professionnelles -->
+                    <div class="parcours-item professionnel video-item" data-category="professionnel">
+                        <div class="item-image">
+                            <video poster="media/prof/image de prix.jpeg">
+                                <source src="media/prof/video de gangant .mp4" type="video/mp4">
+                            </video>
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                                <div class="play-button">
+                                    <i class='bx bx-play'></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Vidéo Gagnant" data-en="Winner Video">Vidéo Gagnant</h4>
+                            <p data-fr="1ère place à la région Fès-Meknès dans le concours d'innovations" data-en="1st place in Fès-Meknès region in the innovation competition">1ère place à la région Fès-Meknès dans le concours d'innovations</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel video-item" data-category="professionnel">
+                        <div class="item-image">
+                            <video poster="media/prof/cover.jpg">
+                                <source src="media/prof/video de presentation.mp4" type="video/mp4">
+                            </video>
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                                <div class="play-button">
+                                    <i class='bx bx-play'></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Présentation Projet" data-en="Project Presentation">Présentation Projet</h4>
+                            <p data-fr="Présentation détaillée de mes projets" data-en="Detailed presentation of my projects">Présentation détaillée de mes projets</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+
+                    <div class="parcours-item professionnel" data-category="professionnel">
+                        <div class="item-image">
+                            <img src="media/prof/image chez projet.jpeg" alt="Projet Innovation">
+                            <div class="item-overlay">
+                                <span class="category-badge professionnel" data-fr="PROFESSIONNEL" data-en="PROFESSIONAL">PROFESSIONNEL</span>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h4 data-fr="Projet Innovation" data-en="Innovation Project">Projet Innovation</h4>
+                            <p data-fr="Images de projets réalisés avec passion et expertise technique" data-en="Images of projects realized with passion and technical expertise">Images de projets réalisés avec passion et expertise technique</p>
+                            <span class="item-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal pour affichage détaillé -->
+        <div class="parcours-modal" id="parcoursModal">
+            <div class="modal-overlay" id="modalOverlay"></div>
+            <div class="modal-content">
+                <button class="modal-close" id="modalClose" title="Fermer" data-fr-title="Fermer" data-en-title="Close">
+                    <i class='bx bx-x'></i>
+                </button>
+                <div class="modal-body">
+                    <div class="modal-image">
+                        <img id="modalImg" src="" alt="">
+                        <video id="modalVideo" style="display: none;" controls>
+                            <source id="modalVideoSource" src="" type="video/mp4">
+                        </video>
+                        <button class="zoom-btn" id="zoomBtn" title="Voir en plein écran" data-fr-title="Voir en plein écran" data-en-title="View fullscreen">
+                            <i class='bx bx-fullscreen'></i>
+                        </button>
+                    </div>
+                    <div class="modal-info">
+                        <div class="modal-badge" id="modalBadge" data-fr-academique="ACADÉMIQUE" data-en-academique="ACADEMIC" data-fr-professionnel="PROFESSIONNEL" data-en-professionnel="PROFESSIONAL"></div>
+                        <h2 id="modalTitle"></h2>
+                        <p id="modalDescription"></p>
+                        <div class="modal-details">
+                            <div class="detail-item">
+                                <i class='bx bx-calendar'></i>
+                                <span id="modalYear"></span>
+                            </div>
+                            <div class="detail-item">
+                                <i class='bx bx-category'></i>
+                                <span id="modalCategory"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mes Services Section -->
+    <section class="mes-services-section" id="projet">
+        <div class="services-container">
+            <div class="services-header">
+                <h2 class="heading" data-fr="Mes Services" data-en="My Services">Mes services</h2>
+                <p class="subtitle" data-fr="CE QUE JE PEUX FAIRE POUR VOUS" data-en="WHAT I CAN DO FOR YOU">CE QUE JE PEUX FAIRE POUR VOUS</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Développement Web Fullstack -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class='bx bx-code-alt'></i>
+                    </div>
+                    <h3 data-fr="Développement Web Fullstack & Solutions Digitales" data-en="Fullstack Web Development & Digital Solutions">Développement Web Fullstack & Solutions Digitales</h3>
+                    <ul class="service-list">
+                        <li data-fr="Conception et développement d'applications web complètes et modulaires" data-en="Design and development of complete and modular web applications">Conception et développement d'applications web complètes et modulaires</li>
+                        <li data-fr="Création de systèmes de gestion commerciale et industrielle sur mesure" data-en="Creation of custom business and industrial management systems">Création de systèmes de gestion commerciale et industrielle sur mesure</li>
+                        <li data-fr="Interfaces modernes, ergonomiques et interactives avec animations et tableaux de bord" data-en="Modern, ergonomic and interactive interfaces with animations and dashboards">Interfaces modernes, ergonomiques et interactives avec animations et tableaux de bord</li>
+                        <li data-fr="Déploiement de plateformes multi-modules intégrant RH, Finance, Gestion, Production, etc." data-en="Deployment of multi-module platforms integrating HR, Finance, Management, Production, etc.">Déploiement de plateformes multi-modules intégrant RH, Finance, Gestion, Production, etc.</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: Systèmes Embarqués & Industrial IoT -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class='bx bx-chip'></i>
+                    </div>
+                    <h3 data-fr="Systèmes Embarqués & Industrial IoT" data-en="Embedded Systems & Industrial IoT">Systèmes Embarqués & Industrial IoT</h3>
+                    <ul class="service-list">
+                        <li data-fr="Intégration de machines et équipements industriels dans des réseaux connectés" data-en="Integration of machines and industrial equipment into connected networks">Intégration de machines et équipements industriels dans des réseaux connectés</li>
+                        <li data-fr="Automatisation des processus et digitalisation des flux de production" data-en="Process automation and digitalization of production flows">Automatisation des processus et digitalisation des flux de production</li>
+                        <li data-fr="Solutions de contrôle, monitoring et optimisation des installations industrielles" data-en="Control, monitoring and optimization solutions for industrial facilities">Solutions de contrôle, monitoring et optimisation des installations industrielles</li>
+                        <li data-fr="Développement de systèmes IoT sur mesure pour améliorer performance et efficacité" data-en="Development of custom IoT systems to improve performance and efficiency">Développement de systèmes IoT sur mesure pour améliorer performance et efficacité</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: DevOps & Cloud -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class='bx bx-cloud'></i>
+                    </div>
+                    <h3 data-fr="DevOps & Cloud" data-en="DevOps & Cloud">DevOps & Cloud</h3>
+                    <ul class="service-list">
+                        <li data-fr="Mise en place de pipelines CI/CD automatisés pour vos applications et services" data-en="Implementation of automated CI/CD pipelines for your applications and services">Mise en place de pipelines CI/CD automatisés pour vos applications et services</li>
+                        <li data-fr="Conception d'architectures cloud performantes, sécurisées et scalables" data-en="Design of high-performance, secure and scalable cloud architectures">Conception d'architectures cloud performantes, sécurisées et scalables</li>
+                        <li data-fr="Optimisation des performances applicatives et des infrastructures IT" data-en="Optimization of application performance and IT infrastructure">Optimisation des performances applicatives et des infrastructures IT</li>
+                        <li data-fr="Gestion et configuration avancée des réseaux et systèmes informatiques" data-en="Advanced management and configuration of networks and IT systems">Gestion et configuration avancée des réseaux et systèmes informatiques</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4: Formations & Consulting -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class='bx bx-book-open'></i>
+                    </div>
+                    <h3 data-fr="Formations & Consulting" data-en="Training & Consulting">Formations & Consulting</h3>
+                    <ul class="service-list">
+                        <li data-fr="Formations avancées sur technologies web, IoT et automatisation industrielle" data-en="Advanced training on web technologies, IoT and industrial automation">Formations avancées sur technologies web, IoT et automatisation industrielle</li>
+                        <li data-fr="Audit de code et des systèmes pour améliorer fiabilité et maintenabilité" data-en="Code and system audits to improve reliability and maintainability">Audit de code et des systèmes pour améliorer fiabilité et maintenabilité</li>
+                        <li data-fr="Optimisation architecturale et opérationnelle des projets existants" data-en="Architectural and operational optimization of existing projects">Optimisation architecturale et opérationnelle des projets existants</li>
+                        <li data-fr="Accompagnement stratégique pour digitalisation et transformation numérique" data-en="Strategic support for digitalization and digital transformation">Accompagnement stratégique pour digitalisation et transformation numérique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section class="profile-showcase" id="profile">
+        <div class="profile-container">
+            <div class="profile-content">
+                <div class="profile-image-wrapper">
+                    <div class="profile-image">
+                        <img src="media/photo de moi.jpeg" alt="Yassine Saidi">
+                        <div class="profile-overlay">
+                            <div class="profile-info">
+                                <h2 data-fr="Yassine Saidi" data-en="Yassine Saidi">Yassine Saidi</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-details">
+                    <h3 data-fr="Statistiques" data-en="Statistics">Statistiques</h3>
+                    <p data-fr="Développeur Full Stack passionné avec 5 ans d'expérience en création d'applications web complètes, robustes et performantes. Spécialisé dans les solutions digitales innovantes et l'intégration de systèmes embarqués." data-en="Passionate Full Stack Developer with 5 years of experience creating complete, robust and high-performance web applications. Specialized in innovative digital solutions and embedded systems integration.">Développeur Full Stack passionné avec 5 ans d'expérience en création d'applications web complètes, robustes et performantes. Spécialisé dans les solutions digitales innovantes et l'intégration de systèmes embarqués.</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-value">5+</span>
+                            <span class="stat-label" data-fr="Ans d'expérience" data-en="Years Experience">Ans d'expérience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">20+</span>
+                            <span class="stat-label" data-fr="Projets réalisés" data-en="Projects Completed">Projets réalisés</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">100%</span>
+                            <span class="stat-label" data-fr="Satisfaction client" data-en="Client Satisfaction">Satisfaction client</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="down-box" id="compétences">
+        <div class="contactSkills">
+            
+            <div class="skills">
+                <div class="container">
+                    <div class="skillBox">
+                        <div class="main-text">
+                            <h2 class="heading" data-fr="Mes compétences" data-en="My Skills">Mes compétences</h2>
+                            <span data-fr="Laissez-moi vous aider" data-en="Let me help you">Laissez-moi vous aider</span>
+                        </div>
+                        <div class="skill-wrap">
+                            <!-- First Row -->
+                            <!-- HTML -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-html5'></i>
+                                </div>
+                                <div class="sk-title">HTML</div>
+                            </div>
+
+                            <!-- CSS -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-css3'></i>
+                                </div>
+                                <div class="sk-title">CSS</div>
+                            </div>
+
+                            <!-- JavaScript -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-javascript'></i>
+                                </div>
+                                <div class="sk-title">JavaScript</div>
+                            </div>
+
+                            <!-- React -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-react'></i>
+                                </div>
+                                <div class="sk-title">React</div>
+                            </div>
+
+                            <!-- PHP -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-php'></i>
+                                </div>
+                                <div class="sk-title">PHP</div>
+                            </div>
+
+                            <!-- Laravel -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bx-code-alt'></i>
+                                </div>
+                                <div class="sk-title">Laravel</div>
+                            </div>
+
+                            <!-- Node.js -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-nodejs'></i>
+                                </div>
+                                <div class="sk-title">Node.js</div>
+                            </div>
+
+                            <!-- Python -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-python'></i>
+                                </div>
+                                <div class="sk-title">Python</div>
+                            </div>
+
+                            <!-- Second Row -->
+                            <!-- MySQL -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-mysql'></i>
+                                </div>
+                                <div class="sk-title">MySQL</div>
+                            </div>
+
+                            <!-- PostgreSQL -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-postgresql'></i>
+                                </div>
+                                <div class="sk-title">PostgreSQL</div>
+                            </div>
+
+                            <!-- Redis -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-redis'></i>
+                                </div>
+                                <div class="sk-title">Redis</div>
+                            </div>
+
+                            <!-- MongoDB -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-mongodb'></i>
+                                </div>
+                                <div class="sk-title">MongoDB</div>
+                            </div>
+
+                            <!-- Arduino -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bx-microchip'></i>
+                                </div>
+                                <div class="sk-title">Arduino</div>
+                            </div>
+
+                            <!-- DevOps -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bx-devices'></i>
+                                </div>
+                                <div class="sk-title">DevOps</div>
+                            </div>
+
+                            <!-- Docker -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-docker'></i>
+                                </div>
+                                <div class="sk-title">Docker</div>
+                            </div>
+
+                            <!-- CI/CD -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bx-cycling'></i>
+                                </div>
+                                <div class="sk-title">CI/CD</div>
+                            </div>
+
+                            <!-- GitLab -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bxl-gitlab'></i>
+                                </div>
+                                <div class="sk-title">GitLab</div>
+                            </div>
+
+                            <!-- Cloud Computing -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bx-cloud'></i>
+                                </div>
+                                <div class="sk-title">Cloud</div>
+                            </div>
+
+                            <!-- Network -->
+                            <div class="skill">
+                                <div class="skill-icon">
+                                    <i class='bx bx-network-chart'></i>
+                                </div>
+                                <div class="sk-title">Network</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-fr="Copyright © 2023 Yassine Saidi. Tous droits réservés." data-en="Copyright © 2023 Yassine Saidi. All rights reserved.">Copyright © 2023 Yassine Saidi. Tous droits réservés.</p>
+    </footer>
+
+    <div id="progress">
+        <span id="progress-value">
+            <i class='bx bxs-chevrons-up' ></i>
+        </span>
+    </div>
+
+    <!-- Modal pour affichage des médias -->
+    <div id="mediaModal" class="media-modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeMediaModal()">&times;</span>
+            <div class="modal-media" id="modalMedia">
+                <!-- Le contenu sera injecté dynamiquement -->
+            </div>
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- scroll reveal  -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Swiper JS -->
+     <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <!-- mixitup cdn js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js"></script>
+    <script src="translations.js"></script>
+    <script src="media-manager.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
